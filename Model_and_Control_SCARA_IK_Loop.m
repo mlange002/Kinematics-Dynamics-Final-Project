@@ -133,5 +133,6 @@ end
 for k = 1:size(configSequence, 1)
     iviz.Configuration = configSequence(k, :);
     drawnow;
+    disp(poseErrors)
     pause(0.2);
 end
